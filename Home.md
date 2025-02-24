@@ -137,7 +137,7 @@ Description
 
 
 
-### 2. The results obtained for part 1 step 2 of this lab are shown in the table below. 
+### 2. The results obtained for part 1 step 2 of this lab are shown in the table below. The gain measured is approximately 35.88, while the calculated gain is approximately 40.24. The error between the gains is approximately 10.8%.
 
  
 ![image](https://github.com/user-attachments/assets/4dc12db6-47b4-45de-b31d-fd43f6dd4321)
