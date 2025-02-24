@@ -160,10 +160,9 @@ Description
 
 
  
+![image](https://github.com/user-attachments/assets/c0ca6bb6-7011-4c7a-8163-4b3865c18a10)
 
-> Table 4; Vin and Vout of voltage follower op amp circuit measured with oscilloscope. 
-
-
+> Table 4; Vin and Vout of voltage follower op amp circuit measured with oscilloscope. The gain calculated for the circuit above is 1.
 
 
 ### Didn't get to steps 2-4.
