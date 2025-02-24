@@ -22,7 +22,16 @@ Description
 
 -List  
 
-# Test Equipment 
+# •	A Bread Board
+•	Two DC Power supplies
+•	A Digital Multimeter
+•	A Function Generator
+•	An Oscilloscope
+•	Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ
+•	Capacitors: 1nF and 100 nF
+•	An LM741 Op Amp
+•	A 10 kΩ trimmer potentiometer
+
 
  
 
