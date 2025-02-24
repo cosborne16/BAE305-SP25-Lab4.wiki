@@ -113,13 +113,15 @@ Description
 
 # Results 
 
+  
+# Part 1: Limits of Op-Amps
 
 
 > Table 1; Measurements of Resistors 
 
 
 
-### 1. The results obtained for step 1 of this lab are shown in the table below. 
+### 1. The results obtained for part 1 step 1 of this lab are shown in the table below. 
 
 
 
@@ -131,45 +133,36 @@ Description
 
 
 
-### 2. The results obtained for step 2 of this lab are shown in the table below. 
+### 2. The results obtained for part 1 step 2 of this lab are shown in the table below. 
 
  
 
-> Table 2; Table  
+> Table 2; Measured gain and Calculated Gain using Oscilloscope in moderate gain op-amp circuit.
 
  
 
-### 3. The results obtained for step 3 of this lab are shown in the table below. 
+### 3. The results obtained for part 1 step 3 of this lab are shown in the table below. 
 
  
 
-> Table 3; Table  
+> Table 3; Measured gain and Calculated Gain using Oscilloscope in moderate gain op-amp circuit.
+
+# Part 2: Op Amps and Frequency Response
+
+
+
+### 1. The results obtained for part 2 step 1 of this lab are shown in the table below.
+
 
  
 
+> Table 4; Vin and Vout of voltage follower op amp circuit measured with oscilloscope. 
+
+
+
+
+### Didn't get to steps 2-4.
  
-
-### 4. The results obtained for step 4 of this lab are shown below. 
-
- 
-
-> Figure 13; Table 
-
- 
-
-### Overall  
-
- 
-
-> Figure 14; Testing Picture 
-
-  
-
-> Figure 14; Testing Picture 
-
- 
-
-> Figure 14; Testing Picture 
 
 
  
@@ -191,6 +184,8 @@ Part 2:
 
 Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.  
 Discussion
+
+# Did not get to discussion question 2
 
 # Conclusion 
 
