@@ -41,29 +41,31 @@ Description
 
  
 
-> Figure 1; Devices 
+> Picture 1; Digital Multimeter
+
+
+ 
+> Picture 2; DC Power Supply
+
+
+
+> Picture 3; Function Generator
+
+
+
+> Picture 4; Oscilloscope
 
  
 
-> Figure 2; Devices 
-
- 
-
-> Figure 3; Devices 
-
+> Picture 5; All other testing materials: Breadboard, Resistors, Capacitors, an LM741 Op Amp, potentiometer
  
 
 # Test Procedures 
 
- 
+ Task: Build several simple circuits using Op Amps and to learn how different circuits modify the operation of an Op Amp.                                                                       
 
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.  
-
- 
-
-When starting Lab 1:  
-
-> Figure 4;What is given 
+  
+# Part 1: Limits of Op-Amps
 
  
 
@@ -71,19 +73,17 @@ When starting Lab 1:
 
  
 
-> Figure 5; Schematic for Step 1 
+> Figure 1; Inverting Op-Amp Circuit
 
  
 
 ### Step 2 
 
- 
 
-Step 2 Description 
 
  
 
-> Figure 6; Schematic for Step 2 
+> Figure 2; Moderate Gain Op-Amp Circuit
 
  
 
@@ -91,39 +91,45 @@ Step 2 Description
 
 ### Step 3 
 
- 
-
-Step 3 Description 
 
  
 
-> Figure 7; Schematic for Step 3 
+> Figure 3; High Gain Op-Amp Circuit
 
  
 
-### Step 4 
+# Part 2: Op Amps and Frequency Response
 
- 
+### Step 1
 
-Step 4 Description 
 
- 
+> Figure 4; Voltage Follower Op Amp Circuit
 
-> Figure 8; Schematic for Step 4 
 
- 
 
- 
+#### Did not make it to steps 2-4
+
+
 
 # Results 
 
- 
+
+
+> Table 1; Measurements of Resistors 
+
+
 
 ### 1. The results obtained for step 1 of this lab are shown in the table below. 
 
-> Table 1; Table 
 
- 
+
+> Table 2; Vo vs. Vi Data by adjusting potentiometer
+
+
+
+> Graph 1; Graph of data derived from Vo vs Vi Table
+
+
 
 ### 2. The results obtained for step 2 of this lab are shown in the table below. 
 
