@@ -123,7 +123,7 @@ Description
 
 
 
-### 1. The results obtained for part 1 step 1 of this lab are shown in the table below. 
+### 1. The results obtained for part 1 step 1 of this lab are shown in the table below. The values show that when an inverting op amp circuit is built, the voltage in and the voltage out have an inverse relationship when adjusting the potentiometer.
 
 
 ![image](https://github.com/user-attachments/assets/f80bd981-c1b2-44be-9f12-8ed6353c9eea)
