@@ -18,10 +18,6 @@ Description
 
 # Materials 
 
- 
-
--List  
-
 •	A Bread Board
 
 •	Two DC Power supplies
