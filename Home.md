@@ -185,7 +185,7 @@ Part 2:
 Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.  
 Discussion
 
-# Did not get to discussion question 2
+### Did not get to discussion question 2
 
 # Conclusion 
 
