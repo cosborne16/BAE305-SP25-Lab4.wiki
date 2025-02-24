@@ -140,6 +140,7 @@ Description
 ### 2. The results obtained for part 1 step 2 of this lab are shown in the table below. 
 
  
+![image](https://github.com/user-attachments/assets/4dc12db6-47b4-45de-b31d-fd43f6dd4321)
 
 > Table 2; Measured gain and Calculated Gain using Oscilloscope in moderate gain op-amp circuit.
 
