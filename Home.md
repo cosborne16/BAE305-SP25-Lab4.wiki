@@ -117,6 +117,8 @@ Description
 # Part 1: Limits of Op-Amps
 
 
+![image](https://github.com/user-attachments/assets/6d13d9a2-2ad5-4a93-babb-83242f177e75)
+
 > Table 1; Measurements of Resistors 
 
 
@@ -124,10 +126,12 @@ Description
 ### 1. The results obtained for part 1 step 1 of this lab are shown in the table below. 
 
 
+![image](https://github.com/user-attachments/assets/f80bd981-c1b2-44be-9f12-8ed6353c9eea)
 
 > Table 2; Vo vs. Vi Data by adjusting potentiometer
 
 
+![image](https://github.com/user-attachments/assets/4476dd4f-5468-4690-a88a-2c2e3f29e4fc)
 
 > Graph 1; Graph of data derived from Vo vs Vi Table
 
