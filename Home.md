@@ -1,8 +1,8 @@
-#Lab 4 –  Go Big: Operational Amplifiers
+# Lab 4 –  Go Big: Operational Amplifiers
 
  
 
-*By: Chloe Osborne and Emily Mallory 
+*By: Chloe Osborne and Emily Mallory*
 
  
 
