@@ -72,6 +72,7 @@ Description
 ### Step 1 
 
  
+![image](https://github.com/user-attachments/assets/0c86186b-c97f-493a-871d-27d810406569)
 
 > Figure 1; Inverting Op-Amp Circuit
 
@@ -82,6 +83,7 @@ Description
 
 
  
+![image](https://github.com/user-attachments/assets/7f2f76cc-155b-433f-8d0d-d76e4a36215e)
 
 > Figure 2; Moderate Gain Op-Amp Circuit
 
@@ -93,6 +95,7 @@ Description
 
 
  
+![image](https://github.com/user-attachments/assets/3c6459c8-cff9-425a-a0c9-721d45508d56)
 
 > Figure 3; High Gain Op-Amp Circuit
 
@@ -102,6 +105,9 @@ Description
 
 ### Step 1
 
+
+
+![image](https://github.com/user-attachments/assets/d24a36aa-70fb-4266-a202-7c103d657def)
 
 > Figure 4; Voltage Follower Op Amp Circuit
 
