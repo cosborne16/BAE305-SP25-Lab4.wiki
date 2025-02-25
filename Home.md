@@ -182,7 +182,7 @@ Description
 Part 1:
 
 Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain. 
-Discussion
+The performance of the moderate gain amplifier circuit to its expected theoretical performance with regards to gain was moderately close.
 
 Comment on the limits of op-amp circuits with respect to maximum output voltage. 
 Discussion
