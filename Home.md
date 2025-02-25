@@ -6,9 +6,9 @@
 
 # Introduction/Summary 
 
-*Lab 4- Go Big: Operational Amplifiers* was focused on learning the basics of what operational amplifiers are and how to use them in a basic circuit. In building these circuits, we used the op amps in our circuits along with more than one function generator, multiple resistors, a potentiometer, and looking at signals using the O-scope.
+*Lab 4- Go Big: Operational Amplifiers* focused on learning the basics of operational amplifiers and how different types of op amps affect different basic circuits. When building these circuits, we used the op amps given along with two DC power supply's, a function generator, multiple resistors, a potentiometer, while measuring and observing signals using the O-scope.
 
-The lab was constructed into two parts, part one being focused on Limits of Op Amps and part two being focused on op amps and frequency response. Part 1 shows the limits of op amps in having you build three different circuits, with three different op amps. One with an inverting Op Amp and potentiometer, another moderate gain op amp using the O-scope to find measured and calculated gain, and finally one as a high gain op amp to find measured and calculated gain. Part two consists of four steps, but we ran out of time and were only able to complete step one. In this step one of part two the voltage follower op amp was given and we followed steps to look at voltage and frequency relationships. Parts two through four were focused on applying frequency and changing it to the different op amps provided. What we completed of the lab showed us how different types of op amps will affect different circuits and what is being measured, as well as how to find this data using both the function generator and the Oscilloscope to measure the Vi and Vo relationship. 
+The lab was constructed into two parts, part one being focused on limits of op amps and part two being focused on op amps and frequency response. Part 1 shows the limits of op amps by having you build three different circuits, with three different op amps. One with an inverting op amp and potentiometer, another moderate gain op amp using the O-scope to find measured and calculated gain, and finally one as a high gain op amp to also find measured and calculated gain. Part two consists of four steps, but we ran out of time and were only able to complete step one. In this step one of part two the voltage follower op amp was given and we followed steps to look at voltage and frequency relationships. Parts two through four were focused on applying frequency and changing it to the different op amps provided. What we completed of the lab showed us how different types of op amps will affect different circuits and what is being measured, as well as how to find this data using the DC power supplies, Function Generator, and most importantly the Oscilloscope to measure the Vi and Vo relationship. 
 
 
 # Materials 
@@ -139,7 +139,7 @@ The lab was constructed into two parts, part one being focused on Limits of Op A
 
 # Part 2: Op amps and Frequency Response
 
-### 1. The results obtained for part 2 step 1 of this lab are shown in the table below. The circuit shown in Figure 4 was built and the Vout and Vin were measured. The gain calculated for the circuit is 1.
+### 1. The results obtained for part 2 step 1 of this lab are shown in the table below. The circuit shown in Figure 4 was built and the Vout and Vin were measured. The gain calculated for the circuit is 1, which is validated by the O-scope reading of both Vi and Vo in the same position.
 
 
 
