@@ -129,12 +129,12 @@ Description
 
 
 
-### 1. The results obtained for part 1 step 1 of this lab are shown in the table below. The values show that when an inverting op amp circuit is built, the voltage in and the voltage out have an inverse relationship when adjusting the potentiometer.
+### 1. The results obtained for part 1 step 1 of this lab are shown in the table below. The circuit shown in Figure 1 above was built and the Vout and Vin values were measured while adjusting the potentiometer between the values -15V and 15V. The values from the table and graph show that when an inverting op amp circuit is built, the voltage in and the voltage out have an inverse relationship.
 
 
 ![image](https://github.com/user-attachments/assets/f80bd981-c1b2-44be-9f12-8ed6353c9eea)
 
-> Table 2; Vo vs. Vi Data by adjusting potentiometer
+> Table 2; Vo vs. Vi Data when adjusting potentiometer
 
 
 ![image](https://github.com/user-attachments/assets/4476dd4f-5468-4690-a88a-2c2e3f29e4fc)
@@ -143,7 +143,7 @@ Description
 
 
 
-### 2. The results obtained for part 1 step 2 of this lab are shown in the table below. The gain measured is approximately 35.88, while the calculated gain is approximately 40.24. The error between the gains is approximately 10.8%.
+### 2. The results obtained for part 1 step 2 of this lab are shown in the table below. The circuit shown in Figure 2 was built and the Vout and Vin were measured. The gain measured is approximately 35.88, while the calculated gain is approximately 40.24. The error between the gains is approximately 10.8%.
 
  
 ![image](https://github.com/user-attachments/assets/4dc12db6-47b4-45de-b31d-fd43f6dd4321)
@@ -152,17 +152,17 @@ Description
 
  
 
-### 3. The results obtained for part 1 step 3 of this lab are shown in the table below. 
+### 3. The results obtained for part 1 step 3 of this lab are shown in the table below. The circuit shown in Figure 3 was built and the Vout and Vin were measured.
 
  
 
-> Table 3; Measured gain and Calculated Gain using Oscilloscope in moderate gain op-amp circuit.
+> Table 3; Measured gain and Calculated Gain using Oscilloscope in high gain op-amp circuit.
 
 # Part 2: Op Amps and Frequency Response
 
 
 
-### 1. The results obtained for part 2 step 1 of this lab are shown in the table below. The gain calculated for the circuit is 1.
+### 1. The results obtained for part 2 step 1 of this lab are shown in the table below. The circuit shown in Figure 4 was built and the Vout and Vin were measured. The gain calculated for the circuit is 1.
 
 
  
