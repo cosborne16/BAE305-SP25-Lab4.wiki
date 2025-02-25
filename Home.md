@@ -152,9 +152,10 @@ Description
 
  
 
-### 3. The results obtained for part 1 step 3 of this lab are shown in the table below. The circuit shown in Figure 3 was built and the Vout and Vin were measured.
+### 3. The results obtained for part 1 step 3 of this lab are shown in the table below. The circuit shown in Figure 3 was built and the Vout and Vin were measured. The gain measured is approximately 39.04, while the calculated gain is approximately 1500. The error between these measurements is approximately 97.4%, which can be due to many things while will be discussed later in discussion questions.
 
  
+![image](https://github.com/user-attachments/assets/2b14a8e6-e0d7-498d-915a-a33c6d6168bc)
 
 > Table 3; Measured gain and Calculated Gain using Oscilloscope in high gain op-amp circuit.
 
@@ -183,20 +184,19 @@ Description
 
 ### Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain. 
 
-The performance of the moderate gain amplifier circuit to its expected theoretical performance with regards to gain was moderately close.
+The performance of the moderate gain amplifier circuit compared to its expected theoretical performance with regards to gain was moderately close. The measured gain was 35.88, while the calculated gain was 40.24. The error for these two gains is 10.8%, which is a small discrepancy and overall shows that the moderate gain op amp performed as expected. The performance of the high gain amplifier compared to its expected theoretical performance with regards to gain was not as expected. The measured gain was 39.04, which is far lower than the calculated gain, which was 1500. This provides a 97.4% error. This may be due to the frequency the op amp is being tested at, or simply due to human error.
+
 
 ### Comment on the limits of op-amp circuits with respect to maximum output voltage. 
-Discussion
+The maximum output voltage is limited by the power supply rails. In this case, the op-amp is powered by ±15V, meaning Vo cannot exceed +15V or -15V, even if the theoretical calculation suggests a higher value. In this high gain circuit, the theoretical output should be Vo = 1500 * 0.712 = 1068V. However, the op amp cannot produce voltages beyond ±15V. This will distort the waveform, and provide a sine wave that is not as clean.
 
 ### Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance? 
-Discussion
+The LM741 op amps are not perfectly symmetric in terms of positive vs. negative voltage measurements. The LM741 does not provide an exact ±15V output measurement even if powered by ±15V. The output is limited to around ±13V to ±14V due to internal voltage drops. The positive and negative output swings are often not exactly equal, leading to small offsets.
 
 ### Part 2:
 
 ### Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.  
-Discussion
-
-### Did not get to discussion question 2
+Did not get to discussion question 2
 
 # Conclusion 
 
