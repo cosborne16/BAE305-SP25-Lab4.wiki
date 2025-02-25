@@ -196,7 +196,7 @@ The LM741 op amps are not perfectly symmetric in terms of positive vs. negative 
 ### Part 2:
 
 ### Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.  
-Did not get to discussion question 2
+While we did not completely finish part 2 of this lab, the voltage follower op amp circuit did behave as expected. The theoretical gain was supposed to be 1, and when we measured the values using the oscilloscope, Vo and Vin measured the same, so the gain ended up being 1. 
 
 # Conclusion 
 
