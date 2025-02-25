@@ -155,7 +155,7 @@ Description
 ### 3. The results obtained for part 1 step 3 of this lab are shown in the table below. The circuit shown in Figure 3 was built and the Vout and Vin were measured. The gain measured is approximately 39.04, while the calculated gain is approximately 1500. The error between these measurements is approximately 97.4%, which can be due to many things while will be discussed later in discussion questions.
 
  
-![image](https://github.com/user-attachments/assets/2b14a8e6-e0d7-498d-915a-a33c6d6168bc)
+![image](https://github.com/user-attachments/assets/26238db7-00be-49c2-a95a-25bf590227fe)
 
 > Table 3; Measured gain and Calculated Gain using Oscilloscope in high gain op-amp circuit.
 
