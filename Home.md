@@ -179,21 +179,21 @@ Description
 
 # Discussion 
 
-Part 1:
+### Part 1:
 
 ### Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain. 
 
 The performance of the moderate gain amplifier circuit to its expected theoretical performance with regards to gain was moderately close.
 
-Comment on the limits of op-amp circuits with respect to maximum output voltage. 
+### Comment on the limits of op-amp circuits with respect to maximum output voltage. 
 Discussion
 
-Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance? 
+### Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance? 
 Discussion
 
-Part 2:
+### Part 2:
 
-Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.  
+### Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.  
 Discussion
 
 ### Did not get to discussion question 2
